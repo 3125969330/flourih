@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flourish - Apoyo Emocional para Adolescentes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Barra de navegación -->
+    <nav>
+        <ul class="navbar">
+            <li><button onclick="mostrarSeccion('inicio')">Inicio</button></li>
+            <li><button onclick="mostrarSeccion('test')">Test</button></li>
+            <li><button onclick="mostrarSeccion('ayuda')">Ayuda</button></li>
+            <li><button onclick="mostrarSeccion('contacto')">Contacto</button></li>
+        </ul>
+    </nav>
+
+    <!-- Secciones principales -->
+    <main>
+        <!-- Inicio / Abrebocas -->
+        <section id="inicio">
+            <h1>🌸 Bienvenido a Flourish</h1>
+            <p>Flourish es un espacio seguro de apoyo emocional y psicológico <strong>no profesional</strong> para adolescentes (12-18 años).</p>
+            <p>Te acompañamos de manera amable y respetuosa en temas como ansiedad, depresión, autoestima y adicciones.</p>
+
+            <h2>🤖 Conoce a nuestros especialistas virtuales</h2>
+            <div class="bots-container">
+                <div class="bot">
+                    <img src="img/zen.jpg.png" alt="Zen - Ansiedad" class="bot-img">
+                    <h3>Zen (Ansiedad)</h3>
+                    <p>Proporciona técnicas de relajación, ejercicios de respiración y mensajes de calma.</p>
+                </div>
+                <div class="bot">
+                    <img src="img/aurora.png" alt="Aurora - Depresión" class="bot-img">
+                    <h3>Aurora (Depresión leve a moderada)</h3>
+                    <p>Ofrece mensajes de aliento, recursos de autocuidado y recordatorios de esperanza.</p>
+                </div>
+                <div class="bot">
+                    <img src="img/echo.png" alt="Echo - Baja autoestima" class="bot-img">
+                    <h3>Echo (Baja autoestima)</h3>
+                    <p>Trabaja en reforzar la autoestima, desafiar pensamientos negativos y promover la autocompasión.</p>
+                </div>
+                <div class="bot">
+                    <img src="img/eunoia.png" alt="Eunoia - Adicciones digitales" class="bot-img">
+                    <h3>Eunoia (Adicciones digitales)</h3>
+                    <p>Ayuda a gestionar el tiempo en pantalla, encontrar actividades alternativas y controlar el uso excesivo de tecnología.</p>
+                </div>
+                <div class="bot">
+                    <img src="img/ally.png" alt="Ally - Crisis y depresión severa" class="bot-img">
+                    <h3>Ally (Crisis y depresión severa)</h3>
+                    <p>Conecta al usuario con recursos de ayuda profesional y ofrece apoyo emocional en situaciones de emergencia.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ayuda -->
+        <section id="ayuda" style="display:none;">
+            <h2>💡 Ayuda</h2>
+            <p>Si te sientes abrumado o necesitas orientación, aquí encontrarás información básica sobre cómo manejar emociones.</p>
+        </section>
+
+        <!-- Contacto -->
+        <section id="contacto" style="display:none;">
+            <h2>📧 Contacto</h2>
+            <p>Si necesitas ponerte en contacto con nosotros, escribe a <strong>contacto@flourish.com</strong>.</p>
+        </section>
+
+        <!-- Test inicial -->
+        <section id="test" style="display:none;">
+            <h2>📝 Test de Evaluación</h2>
+            <p>Selecciona la opción que mejor describe cómo te sientes:</p>
+            <button onclick="iniciarBot('ansiedad')">Ansiedad</button>
+            <button onclick="iniciarBot('depresion')">Depresión</button>
+            <button onclick="iniciarBot('autoestima')">Baja Autoestima</button>
+            <button onclick="iniciarBot('adicciones')">Adicciones</button>
+        </section>
+
+        <!-- Chat con Bot -->
+        <section id="chat" style="display:none;">
+            <h2 id="chat-titulo">Flourish te acompaña</h2>
+            <p id="chat-mensaje">Aquí recibirás apoyo y orientación según tu selección.</p>
+
+            <textarea id="usuario-mensaje" placeholder="Escribe cómo te sientes..."></textarea><br>
+            <button id="sendBtn">Enviar</button>
+
+            <div id="respuesta-bot"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Flourish - Espacio seguro para adolescentes</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
